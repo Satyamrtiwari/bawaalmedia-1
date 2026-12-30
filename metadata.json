@@ -1,0 +1,6 @@
+{
+  "name": "Bawaal Media",
+  "description": "Digital media and marketing agency creating loud, high-impact campaigns, film production, brand systems, and performance growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
